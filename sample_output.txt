@@ -1,0 +1,105 @@
+Enter the number of process: 
+Arrival Time of Process 1: Burst Time of Process 1: 
+Arrival Time of Process 2: Burst Time of Process 2: 
+Arrival Time of Process 3: Burst Time of Process 3: 
+Processes
+Process_id: 1
+Arrival Time: 0
+Burst Time: 3
+Response Time: 0
+Turnaround Time: 0
+completionTime: 0
+
+Initial Priority Queue
+Process_id: 1
+Arrival Time: 0
+Burst Time: 3
+Response Time: 0
+Turnaround Time: 0
+completionTime: 0
+
+Processes
+Process_id: 2
+Arrival Time: 0
+Burst Time: 6
+Response Time: 0
+Turnaround Time: 0
+completionTime: 0
+
+Initial Priority Queue
+Process_id: 2
+Arrival Time: 0
+Burst Time: 6
+Response Time: 0
+Turnaround Time: 0
+completionTime: 0
+
+Processes
+Process_id: 3
+Arrival Time: 1
+Burst Time: 20
+Response Time: 0
+Turnaround Time: 0
+completionTime: 0
+
+Initial Priority Queue
+Process_id: 3
+Arrival Time: 1
+Burst Time: 20
+Response Time: 0
+Turnaround Time: 0
+completionTime: 0
+
+After Priority Queue
+Process_id: 1
+Arrival Time: 0
+Burst Time: 3
+Response Time: 0
+Turnaround Time: 3
+Waiting Time: 0
+completionTime: 3
+
+Initial Priority Queue Two
+Process_id: 2
+Arrival Time: 0
+Burst Time: 2
+Response Time: 3
+Turnaround Time: 0
+Waiting Time: 0
+completionTime: 0
+
+Initial Priority Queue Two
+Process_id: 3
+Arrival Time: 1
+Burst Time: 16
+Response Time: 6
+Turnaround Time: 0
+Waiting Time: 0
+completionTime: 0
+
+After Priority Queue Two
+Process_id: 2
+Arrival Time: 0
+Burst Time: 2
+Response Time: 3
+Turnaround Time: 13
+Waiting Time: 11
+completionTime: 13
+
+Initial Priority Queue Three
+Process_id: 3
+Arrival Time: 1
+Burst Time: 8
+Response Time: 12
+Turnaround Time: 0
+Waiting Time: 0
+completionTime: 0
+
+After Priority Queue Three
+Process_id: 3
+Arrival Time: 1
+Burst Time: 8
+Response Time: 12
+Turnaround Time: 28
+Waiting Time: 20
+completionTime: 29

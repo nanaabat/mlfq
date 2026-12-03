@@ -24,15 +24,16 @@ int main(){
   //declaring variables
   int processLimit;
   int time;
-  int initialArrivalTime;
   int fig;
   int num;
-  int responseTimeArrives;
   struct process temp_process;
 
   //Number of Process
   printf("Enter the number of process: " );
-  scanf("%d", &processLimit);
+  if (scanf("%d", &processLimit) != 1 || processLimit < 1 || processLimit > MAX) {
+    fprintf(stderr, "Please enter a process count between 1 and %d.\n", MAX);
+    return 1;
+  }
   //process process[processLimit];
   // process queueOne[processLimit];
   // process queueTwo[MAX];
@@ -46,11 +47,11 @@ int main(){
     processes[num].process_id = fig;
 
     //Get Arrival Time
-    printf("\nArrival Time of Process %c: ", processes[num].process_id);
+    printf("\nArrival Time of Process %d: ", processes[num].process_id);
     scanf("%d", &processes[num].arrival_time);
 
     //Get Process Burst Time
-    printf("Burst Time of Process %c: ", processes[num].process_id);
+    printf("Burst Time of Process %d: ", processes[num].process_id);
     scanf("%d", &processes[num].burst_time);
 
     //Save Response time - this will be updated later
@@ -65,9 +66,7 @@ int main(){
   }
 
 
-  int startTime = 0;
   int timeQuantum = 4;
-  int nextQueue;
   int k = 0;
   int r = 0;
   int m = 0;
@@ -216,7 +215,6 @@ int main(){
            printf("completionTime: %d\n",queueTwo[k].completionTime);
 
            k = k+ 1;
-           nextQueue = 2;
         }
     }
 
@@ -302,7 +300,6 @@ int main(){
 
         r = r + 1;
         m++;
-        nextQueue = 3;
 
       }
 
@@ -322,7 +319,7 @@ int main(){
       queueThree[i].turnaroundTime = queueThree[i].completionTime - queueThree[i].arrival_time;;
       queueThree[i].waitingTime = queueThree[i].turnaroundTime - queueThree[i].burst_time;
 
-      printf("\nInitial Priority Queue Three\n");
+      printf("\nAfter Priority Queue Three\n");
       printf("Process_id: %d\n", queueThree[i].process_id);
       printf("Arrival Time: %d\n", queueThree[i].arrival_time);
       printf("Burst Time: %d\n", queueThree[i].burst_time);
